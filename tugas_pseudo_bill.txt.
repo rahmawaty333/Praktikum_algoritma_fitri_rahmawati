@@ -1,0 +1,26 @@
+PROGRAM Kalkulator_Split_Bill
+{Program untuk menghitung total bayar akhir beserta pajak, biaya layanan, dan tagihan patungan per orang}
+
+KAMUS:
+  nama_perwakilan   : string
+  jumlah_orang      : integer
+  harga_makanan     : real
+  pajak_restoran    : real
+  biaya_layanan     : real
+  total_bayar_akhir : real
+  tagihan_per_orang : real
+
+ALGORITMA:
+  read(nama_perwakilan)
+  read(harga_makanan)
+  read(jumlah_orang)
+
+  pajak_restoran <- 0.11 * harga_makanan
+  biaya_layanan <- 0.05 * harga_makanan
+  total_bayar_akhir <- harga_makanan + pajak_restoran + biaya_layanan
+  tagihan_per_orang <- total_bayar_akhir / jumlah_orang
+
+   write(nama_perwakilan)
+   write(total_bayar_akhir)
+   write(tagihan_per_orang)
+
