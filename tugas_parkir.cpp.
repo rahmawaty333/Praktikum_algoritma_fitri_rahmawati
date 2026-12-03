@@ -1,0 +1,23 @@
+#include <iostream>
+
+using namespace std;
+
+int main() {
+    int lama_parkir;
+    int total_biaya = 0;
+
+    // Membaca input durasi parkir (dalam jam) tanpa prompt teks
+    cin >> lama_parkir;
+
+    // Evaluasi tarif parkir progresif
+    if (lama_parkir <= 2) {
+        total_biaya = 3000;
+    } else {
+        total_biaya = 3000 + (lama_parkir - 2) * 1500;
+    }
+
+    // Mencetak total biaya parkir berupa bilangan bulat saja
+    cout << total_biaya << endl;
+
+    return 0;
+}
