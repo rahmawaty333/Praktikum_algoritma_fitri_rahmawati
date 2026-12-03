@@ -1,0 +1,21 @@
+PROGRAM Penggajian_Karyawan
+
+KAMUS:
+  nama_karyawan    : string
+  gaji_pokok       : real
+  tunjangan        : real
+  total_pendapatan : real
+  pajak            : real
+  gaji_bersih      : real
+
+ALGORITMA:
+  read(nama_karyawan)
+  read(gaji_pokok)
+
+  tunjangan <- 0.20 * gaji_pokok
+  total_pendapatan <- gaji_pokok + tunjangan
+  pajak <- 0.10 * total_pendapatan
+  gaji_bersih <- total_pendapatan - pajak
+
+  write(nama_karyawan)
+  write(gaji_bersih)
