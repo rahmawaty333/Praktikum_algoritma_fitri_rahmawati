@@ -1,0 +1,17 @@
+sing namespace std;
+
+int main() {
+    int tahun;
+    
+    // Membaca input tahun
+    cin >> tahun;
+    
+    // Evaluasi kondisi tahun kabisat (habis dibagi 4)
+    if (tahun % 4 == 0) {
+        cout << "KABISAT" << endl;
+    } else {
+        cout << "BUKAN KABISAT" << endl;
+    }
+    
+    return 0;
+}
