@@ -1,0 +1,26 @@
+#include <iostream>
+
+using namespace std;
+
+int main() {
+    char ch;
+    
+    // Membaca satu karakter huruf kecil tanpa prompt teks
+    cin >> ch;
+    
+    // Grouping case untuk huruf vokal
+    switch (ch) {
+        case 'a':
+        case 'i':
+        case 'u':
+        case 'e':
+        case 'o':
+            cout << "VOKAL" << endl;
+            break;
+        default:
+            cout << "KONSONAN" << endl;
+            break;
+    }
+    
+    return 0;
+}
