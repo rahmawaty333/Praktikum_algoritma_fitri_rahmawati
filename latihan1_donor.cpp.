@@ -1,0 +1,20 @@
+#include <iostream>
+
+using namespace std;
+
+int main() {
+    int usia;
+    double berat;
+    
+    // Membaca input usia dan berat badan yang dipisahkan spasi
+    cin >> usia >> berat;
+    
+    // Evaluasi kondisi kelayakan donor
+    if (usia >= 17 && berat >= 45) {
+        cout << "LAYAK DONOR" << endl;
+    } else {
+        cout << "TIDAK LAYAK DONOR" << endl;
+    }
+    
+    return 0;
+}
