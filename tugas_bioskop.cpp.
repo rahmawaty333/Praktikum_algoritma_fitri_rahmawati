@@ -1,0 +1,41 @@
+#include <iostream>
+
+using namespace std;
+
+int main() {
+    char kategori;
+    int jumlah;
+    int harga_satuan = 0;
+
+    // Membaca input kategori studio dan jumlah tiket tanpa prompt teks
+    cin >> kategori >> jumlah;
+
+    // Evaluasi kategori studio menggunakan struktur switch
+    switch (kategori) {
+        case 'R':
+            harga_satuan = 35000;
+            break;
+        case 'V':
+            harga_satuan = 60000;
+            break;
+        case 'I':
+            harga_satuan = 85000;
+            break;
+        default:
+            cout << "STUDIO TIDAK TERSEDIA" << endl;
+            return 0; // Langsung menghentikan program jika kategori tidak valid
+    }
+
+    // Menghitung total harga dasar
+    int total_harga = harga_satuan * jumlah;
+
+    //Penerapan promo rombongan (potongan Rp 20.000 jika jumlah >= 5)
+    if (jumlah >= 5) {
+        total_harga -= 20000;
+    }
+
+    // Mencetak total harga akhir berupa bilangan bulat saja
+    cout << total_harga << endl;
+
+    return 0;
+}
