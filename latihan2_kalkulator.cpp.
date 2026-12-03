@@ -1,0 +1,35 @@
+#include <iostream>
+
+using namespace std;
+
+int main() {
+    int a, b;
+    char op;
+    
+    // Membaca input dengan urutan: a op b (contoh: 10 + 5)
+    cin >> a >> op >> b;
+    
+    switch (op) {
+        case '+':
+            cout << a + b << endl;
+            break;
+        case '-':
+            cout << a - b << endl;
+            break;
+        case '*':
+            cout << a * b << endl;
+            break;
+        case '/':
+            if (b == 0) {
+                cout << "ERROR: PEMBAGIAN NOL" << endl;
+            } else {
+                cout << a / b << endl;
+            }
+            break;
+        default:
+            cout << "OPERATOR INVALID" << endl;
+            break;
+    }
+    
+    return 0;
+}
