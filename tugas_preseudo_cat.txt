@@ -1,0 +1,19 @@
+PROGRAM_Estimasi_Biaya_Pengecatan 
+{Program untuk menghitung luas tembok dan estimasi biaya pengecatan}
+
+KAMUS DATA
+   panjang     : real
+   tinggi      : real
+   harga_per_meter : real
+   luas_tembok     : real
+   total_biaya     : real
+
+ALGORITMA
+   read(panjang)
+   read(tinggi)
+   read(harga_per_meter)
+   luas_tembok <- panjang * tinggi
+   total_biaya <- luas_tembok * harga_per_meter
+   write(luas_tembok)
+   write(total_biaya)
+
